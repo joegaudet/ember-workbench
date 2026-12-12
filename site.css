@@ -1072,6 +1072,43 @@ body .site-nav :focus-visible {
   }
 }
 
+/* The search button of the bar opens the command palette. Its rules are in
+   command-palette/page.css, the same on each Workbench site. Here it shows only when scripts run:
+   the script in <head> adds the "js" class. */
+.cp-trigger-item {
+  display: none;
+}
+
+.js .cp-trigger-item {
+  display: block;
+}
+
+/* On a phone the bar has no room for one more item. When scripts run, the search button takes
+   the place of the "Apps" link, and below 360px the place of the "Libraries" link too. The
+   palette finds each tool, and the hero links to the libraries. */
+@media (max-width: 575px) {
+  .js .site-nav .roomy-only {
+    display: none;
+  }
+
+  body .site-nav .theme-toggle {
+    width: 2rem;
+    height: 2rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .js .site-nav ul {
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 359px) {
+  .js .site-nav .js-roomy-only {
+    display: none;
+  }
+}
+
 
 /* A wood grain under the hero, the same on each Workbench site. It is drawn by an SVG filter:
    long, thin noise, cut into bands. */
