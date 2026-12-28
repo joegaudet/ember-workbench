@@ -1,0 +1,1 @@
+var r=(r,...t)=>Object.fromEntries(t.map(t=>[t,r[t]]));export{r as t};

@@ -1,0 +1,1 @@
+import{a,i as n,n as s,o,r,t}from"./chunk-5PZRCEKF-CG1n5kk7.js";async function e(n,s,o){return o.signal?.throwIfAborted(),a(o.engine).layout(n,s,o)}export{t as DEFAULT_NODE_SIZE,s as DEFAULT_SPACING,o as MissingPeerError,e as layout,r as nodeSize,n as registerEngine};

@@ -1,0 +1,1 @@
+import{t as l}from"./desk-jfXlFMBf.js";import{Kt as t,Nt as e}from"./index-_4333rii-BJw2bl_a.js";import{t as o}from"./template-only-hKFl4pV3.js";var s=t(e({id:null,block:"[[[8,[32,0],null,null,null]],[],[]]",moduleName:"(unknown template module)",scope:()=>({Desk:l}),isStrictMode:!0}),o());export{s as default};

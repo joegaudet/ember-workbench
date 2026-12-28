@@ -1,0 +1,1 @@
+var e=new WeakMap;function t(t,n){return null!=n&&e.get(t)!==n&&(e.set(t,n),t.focus({preventScroll:!0}),!0)}export{t};

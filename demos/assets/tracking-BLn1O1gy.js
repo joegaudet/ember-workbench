@@ -1,0 +1,1 @@
+import{Kn as t,Vn as s}from"./index-_4333rii-BJw2bl_a.js";var i=(...i)=>{const[e,n,a]=i,r=new WeakMap,h=a.get;a.get=function(){return r.has(this)||r.set(this,s(h.bind(this))),t(r.get(this))}};export{i as t};

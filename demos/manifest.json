@@ -1,0 +1,455 @@
+[
+  {
+    "name": "benchdog/code",
+    "title": "Benchdog demo: the telemetry of each line of code",
+    "page": "benchdog",
+    "replaces": "img[src$='code-page.png']",
+    "width": 1200
+  },
+  {
+    "name": "benchdog",
+    "title": "Benchdog demo: flags, a trace and an approval",
+    "page": "benchdog",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "benchdog",
+    "title": "Benchdog demo: flags, a trace and an approval",
+    "page": "",
+    "replaces": "[data-panel='app-benchdog'] .app-pic .fg"
+  },
+  {
+    "name": "benchdog/issue",
+    "title": "Benchdog demo: the stack of an issue",
+    "page": "benchdog",
+    "replaces": "img[src$='issue-stack.png']",
+    "width": 958
+  },
+  {
+    "name": "benchdog/trace",
+    "title": "Benchdog demo: the flame graph of a trace",
+    "page": "benchdog",
+    "replaces": "img[src$='trace-flame.png']",
+    "width": 1200
+  },
+  {
+    "name": "biscuit/approval",
+    "title": "Biscuit demo: a write that waits for a person",
+    "page": "biscuit",
+    "replaces": "img[src$='images/screen-approval.webp']",
+    "width": 1280
+  },
+  {
+    "name": "biscuit/approved",
+    "title": "Biscuit demo: after the approval",
+    "page": "biscuit",
+    "replaces": "img[src$='images/screen-approved.webp']",
+    "width": 1280
+  },
+  {
+    "name": "biscuit/connect",
+    "title": "Biscuit demo: connect a service",
+    "page": "biscuit",
+    "replaces": "img[src$='images/screen-connect.webp']",
+    "width": 1280
+  },
+  {
+    "name": "biscuit",
+    "title": "Biscuit demo: connections, linked records and an approval",
+    "page": "biscuit",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "biscuit/links",
+    "title": "Biscuit demo: linked records",
+    "page": "biscuit",
+    "replaces": "img[src$='images/screen-links.webp']",
+    "width": 1280
+  },
+  {
+    "name": "dovetail",
+    "title": "Dovetail demo: two devices and one order",
+    "page": "dovetail",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "foreman",
+    "title": "Foreman demo: a crew of agents",
+    "page": "foreman",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "formwright/date-picker",
+    "title": "Formwright demo: date pickers",
+    "page": "formwright",
+    "replaces": "img[src$='addon-date-picker.png']",
+    "width": 718
+  },
+  {
+    "name": "formwright",
+    "title": "Formwright demo: an order form",
+    "page": "formwright",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "formwright/file-upload",
+    "title": "Formwright demo: file uploads",
+    "page": "formwright",
+    "replaces": "img[src$='addon-file-upload.png']",
+    "width": 718
+  },
+  {
+    "name": "formwright/phone",
+    "title": "Formwright demo: phone numbers",
+    "page": "formwright",
+    "replaces": "img[src$='addon-phone.png']",
+    "width": 718
+  },
+  {
+    "name": "formwright/rich-text",
+    "title": "Formwright demo: a rich text field",
+    "page": "formwright",
+    "replaces": "img[src$='addon-rich-text.png']",
+    "width": 718
+  },
+  {
+    "name": "harnessed",
+    "title": "Harnessed demo: run a test harness on a form",
+    "page": "harnessed",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "home",
+    "title": "The order desk, made of many Workbench tools",
+    "page": "",
+    "replaces": ".desk-art > div"
+  },
+  {
+    "name": "home/parts",
+    "title": "The order desk, made of many Workbench tools",
+    "page": "",
+    "replaces": ".desk-parts > div:first-child > .desk-pic"
+  },
+  {
+    "name": "inlay/board",
+    "title": "Inlay demo: two people move the cards of one board",
+    "page": "inlay",
+    "replaces": "img[src$='office/board-dark.png']",
+    "width": 1264
+  },
+  {
+    "name": "inlay",
+    "title": "Inlay demo: a meeting next to its documents",
+    "page": "inlay",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "inlay/docs",
+    "title": "Inlay demo: two people write one document",
+    "page": "inlay",
+    "replaces": "img[src$='office/docs-dark.png']",
+    "width": 1264
+  },
+  {
+    "name": "inlay/sheets",
+    "title": "Inlay demo: two people edit one sheet",
+    "page": "inlay",
+    "replaces": "img[src$='office/sheets-dark.png']",
+    "width": 1264
+  },
+  {
+    "name": "inlay/slides",
+    "title": "Inlay demo: two people edit one deck",
+    "page": "inlay",
+    "replaces": "img[src$='office/slides-dark.png']",
+    "width": 1264
+  },
+  {
+    "name": "inlay/whiteboard",
+    "title": "Inlay demo: two people on one whiteboard",
+    "page": "inlay",
+    "replaces": "img[src$='office/whiteboard-dark.png']",
+    "width": 1264
+  },
+  {
+    "name": "jig",
+    "title": "Jig demo: a component workshop",
+    "page": "jig",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "joinery/calendar",
+    "title": "Joinery demo: calendar",
+    "page": "joinery",
+    "replaces": "img[src$='components/calendar-dark.png']",
+    "width": 480
+  },
+  {
+    "name": "joinery/card",
+    "title": "Joinery demo: card: a login form",
+    "page": "joinery",
+    "replaces": "img[src$='components/card-dark.png']",
+    "width": 640
+  },
+  {
+    "name": "joinery/chart",
+    "title": "Joinery demo: chart: an interactive bar chart",
+    "page": "joinery",
+    "replaces": "img[src$='components/chart-dark.png']",
+    "width": 800
+  },
+  {
+    "name": "joinery/command",
+    "title": "Joinery demo: command: a command menu",
+    "page": "joinery",
+    "replaces": "img[src$='components/command-dark.png']",
+    "width": 480
+  },
+  {
+    "name": "joinery/data-table",
+    "title": "Joinery demo: data table",
+    "page": "joinery",
+    "replaces": "img[src$='components/data-table-dark.png']",
+    "width": 800
+  },
+  {
+    "name": "joinery",
+    "title": "Joinery demo: an orders app",
+    "page": "joinery",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "joinery/dialog",
+    "title": "Joinery demo: dialog: edit a profile",
+    "page": "joinery",
+    "replaces": "img[src$='components/dialog-dark.png']",
+    "width": 640
+  },
+  {
+    "name": "joinery/dropdown-menu",
+    "title": "Joinery demo: dropdown menu",
+    "page": "joinery",
+    "replaces": "img[src$='components/dropdown-menu-dark.png']",
+    "width": 640
+  },
+  {
+    "name": "joinery/field",
+    "title": "Joinery demo: field: choice cards",
+    "page": "joinery",
+    "replaces": "img[src$='components/field-dark.png']",
+    "width": 640
+  },
+  {
+    "name": "joinery/guide-example",
+    "title": "Joinery demo: an example in the guide",
+    "page": "joinery",
+    "replaces": "img[src$='img/guide-example-dark.png']",
+    "width": 720
+  },
+  {
+    "name": "joinery/input-otp",
+    "title": "Joinery demo: input OTP: a one-time code",
+    "page": "joinery",
+    "replaces": "img[src$='components/input-otp-dark.png']",
+    "width": 320
+  },
+  {
+    "name": "joinery/materials",
+    "title": "Joinery demo: materials: glass",
+    "page": "joinery",
+    "replaces": "img[src$='components/materials-dark.png']",
+    "width": 800
+  },
+  {
+    "name": "joinery/message",
+    "title": "Joinery demo: message: a chat",
+    "page": "joinery",
+    "replaces": "img[src$='components/message-dark.png']",
+    "width": 640
+  },
+  {
+    "name": "joinery/navigation-bar",
+    "title": "Joinery demo: navigation bar",
+    "page": "joinery",
+    "replaces": "img[src$='components/navigation-bar-dark.png']",
+    "width": 480
+  },
+  {
+    "name": "joinery/rich-text-editor",
+    "title": "Joinery demo: rich text editor",
+    "page": "joinery",
+    "replaces": "img[src$='components/rich-text-editor-dark.png']",
+    "width": 640
+  },
+  {
+    "name": "joinery/split-view",
+    "title": "Joinery demo: split view: a notes app",
+    "page": "joinery",
+    "replaces": "img[src$='components/split-view-dark.png']",
+    "width": 800
+  },
+  {
+    "name": "joinery/tab-bar",
+    "title": "Joinery demo: tab bar",
+    "page": "joinery",
+    "replaces": "img[src$='components/tab-bar-dark.png']",
+    "width": 480
+  },
+  {
+    "name": "joinery/tabs",
+    "title": "Joinery demo: tabs",
+    "page": "joinery",
+    "replaces": "img[src$='components/tabs-dark.png']",
+    "width": 480
+  },
+  {
+    "name": "joinery/toolbar",
+    "title": "Joinery demo: toolbar",
+    "page": "joinery",
+    "replaces": "img[src$='components/toolbar-dark.png']",
+    "width": 640
+  },
+  {
+    "name": "joinery/window-frame",
+    "title": "Joinery demo: window frame: a mail window",
+    "page": "joinery",
+    "replaces": "img[src$='components/window-frame-dark.png']",
+    "width": 800
+  },
+  {
+    "name": "kiln",
+    "title": "Kiln demo: a stack of pull requests",
+    "page": "kiln",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "kiln",
+    "title": "Kiln demo: a stack of pull requests",
+    "page": "",
+    "replaces": "[data-panel='app-kiln'] .app-pic .fg"
+  },
+  {
+    "name": "lattice",
+    "title": "Lattice demo: the same orders as a table, a board, a list and a sheet",
+    "page": "lattice",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "ledger",
+    "title": "Ledger demo: the stream of a points account",
+    "page": "ledger",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "lumberyard",
+    "title": "Lumberyard demo: comments on a page of the plan",
+    "page": "lumberyard",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "lumberyard",
+    "title": "Lumberyard demo: comments on a page of the plan",
+    "page": "",
+    "replaces": "[data-panel='app-lumberyard'] .app-pic .fg"
+  },
+  {
+    "name": "marquetry",
+    "title": "Marquetry demo: a UI from a recorded stream",
+    "page": "marquetry",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "meridian",
+    "title": "Meridian demo: a delivery on a map",
+    "page": "meridian",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "millwork",
+    "title": "Millwork demo: the JSON of an order as value objects",
+    "page": "millwork",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "railyard",
+    "title": "Railyard demo: deploy a stack",
+    "page": "railyard",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "real-enums",
+    "title": "Real Enums demo: strings of an API as enums",
+    "page": "real-enums",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "scribe",
+    "title": "Scribe demo: search and a command palette",
+    "page": "scribe",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "skillsaw",
+    "title": "Skillsaw demo: an interview and the plan that it writes",
+    "page": "skillsaw",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "spline",
+    "title": "Spline demo: a workflow editor",
+    "page": "spline",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "switchyard",
+    "title": "Switchyard demo: a statechart that runs",
+    "page": "switchyard",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "till",
+    "title": "Till demo: check a manifest",
+    "page": "till",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "truss/configurator",
+    "title": "Truss demo: the configurator",
+    "page": "truss",
+    "replaces": "img[src$='screens/configurator.jpg']",
+    "width": 1440
+  },
+  {
+    "name": "truss",
+    "title": "Truss demo: a catering plan with rules",
+    "page": "truss",
+    "replaces": ".stage .fg"
+  },
+  {
+    "name": "truss/fleet",
+    "title": "Truss demo: the agent fleet scheduler",
+    "page": "truss",
+    "replaces": "img[src$='screens/fleet.jpg']",
+    "width": 1440
+  },
+  {
+    "name": "truss/models",
+    "title": "Truss demo: the model builder",
+    "page": "truss",
+    "replaces": "img[src$='screens/models.jpg']",
+    "width": 1440
+  },
+  {
+    "name": "truss/pipelines",
+    "title": "Truss demo: a step pipeline",
+    "page": "truss",
+    "replaces": "img[src$='screens/pipelines.jpg']",
+    "width": 1440
+  },
+  {
+    "name": "veneer",
+    "title": "Veneer demo: one render contract for five servers",
+    "page": "veneer",
+    "replaces": ".stage .fg"
+  }
+]

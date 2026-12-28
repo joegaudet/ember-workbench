@@ -1,0 +1,1 @@
+.jp-toolbar{position:relative}.jp-toolbar [aria-pressed=true]{background:var(--accent)}.jp-line{text-align:center;margin:0;font-size:1.375rem;position:absolute;inset:calc(50% + 2.5rem) 0 auto}.jp-bold{font-weight:700}.jp-italic{font-style:italic}.jp-underline{text-underline-offset:4px;text-decoration:underline}

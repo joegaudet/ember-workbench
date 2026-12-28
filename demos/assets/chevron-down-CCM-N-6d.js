@@ -1,0 +1,1 @@
+import{n as a}from"./icon-DcKIwF-O.js";var o=["svg",a,[["path",{d:"m6 9 6 6 6-6"}]]];export{o as t};

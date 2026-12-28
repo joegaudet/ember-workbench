@@ -1,0 +1,1 @@
+throw new Error('Could not resolve "@biscuit-ts/mcp" imported by "@biscuit-ts/server". Is it installed?');

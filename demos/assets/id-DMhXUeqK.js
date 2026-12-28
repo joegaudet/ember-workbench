@@ -1,0 +1,1 @@
+var e=0,t=new WeakMap;function n(n,a){let o=t.get(n);return void 0===o&&t.set(n,o=`jn-${e+=1}`),void 0===a?o:`${o}-${a}`}export{n as t};
